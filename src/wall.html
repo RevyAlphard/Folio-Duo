@@ -1,0 +1,11 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>斜映 · 双幕动态壁纸</title>
+<meta name="author" content="Folio Duo • Template and motion adapted from ARGON / GEMINI by ricedebucat-glitch • CC BY-NC 4.0">
+<!-- Modified from PROJECT ARGON // GEMINI · https://github.com/ricedebucat-glitch/h5-wallpapers/tree/1c19b3f58f8e7ca4644cd461eae17190ec4c3247/argon-gemini
+https://creativecommons.org/licenses/by-nc/4.0/ • Folio Duo adds a 30 s timeline, dual layouts, transitions, palette and editing. See the Credits dialog for terms. -->
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081321;color:#fff;font:14px system-ui}body.quiet{cursor:none}
+canvas{width:100vw;height:100vh;object-fit:contain;display:block}body.fill canvas{object-fit:cover}#msg{position:fixed;inset:48% 10% auto;text-align:center;line-height:1.7}
+nav{position:fixed;bottom:4vh;left:50%;transform:translateX(-50%);display:flex;align-items:center;flex-wrap:wrap;gap:10px;max-width:96vw;width:790px;background:#10151eeb;padding:14px 20px;border-radius:14px}nav[hidden]{display:none}button{color:#f1eee6;background:none;border:0;cursor:pointer;font:inherit}button:hover{color:#95eee6}input{flex:1;min-width:100px;accent-color:#f34b38}output{font:13px Consolas,monospace}
+/*CREDITS*/
+</style></head><body><canvas id="screen"></canvas><div id="msg">正在准备双幕壁纸…</div><nav hidden><button id="run">暂停</button><button id="ab">A → B</button><button id="ba">B → A</button><input id="bar" aria-label="时间" type="range" min="0" max="30" step=".001"><output>00.00 / 30</output><button id="fx">粒子 开</button><button id="fit">铺满</button><button id="full">全屏</button><button id="credits-button" aria-haspopup="dialog">署名与许可</button><button id="hide">隐藏 H</button></nav>
+<!--CREDITS-->

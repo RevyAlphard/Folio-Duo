@@ -1,0 +1,35 @@
+# Generated studio and distribution files
+/Folio-Duo.html
+/Folio-Duo-Manual.html
+/Folio-Duo-v*.html
+/dist/
+/out/
+/result/
+/release/
+/tmp/
+/coverage/
+*.zip
+*.mp4
+*.webm
+*.mov
+*.log
+*.tmp
+
+# Local artwork and custom sessions often include embedded source images.
+/my-art/
+/private/
+/uploads/
+*.duo.json
+!examples/*.duo.json
+node_modules/
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

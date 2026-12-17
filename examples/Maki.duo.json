@@ -1,0 +1,120 @@
+{
+  "format": "Folio-Duo/1",
+  "textLayout": 2,
+  "design": "m",
+  "name": "",
+  "width": 1920,
+  "fps": 60,
+  "colors": [
+    "#f1ebde",
+    "#0b1c2b",
+    "#fa5248",
+    "#9af5e8",
+    "#125266"
+  ],
+  "text": {
+    "title": "MAKI",
+    "surname": "SAEKI",
+    "local": "佐伯 真紀",
+    "project": "APEX GHOST",
+    "number": "37",
+    "team": "SHIRANAMI",
+    "teamLine": "GRAND PRIX",
+    "role": "LEAD RACE ENGINEER",
+    "quote": "Loud and clear, Ritsu.",
+    "track": "SILVERSTONE",
+    "country": "GBR",
+    "grandPrix": "",
+    "year": "2023",
+    "date": "08 JUL",
+    "session": "Q2"
+  },
+  "cut": [
+    1.8,
+    1.8
+  ],
+  "wave": true,
+  "signal": true,
+  "motion": {
+    "camera": 1,
+    "surge": true,
+    "sweep": true,
+    "split": true,
+    "reverse": true
+  },
+  "scenes": [
+    {
+      "name": "应答",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "rotate": 0,
+      "flip": false,
+      "prop": true,
+      "front": true,
+      "fxX": 385,
+      "fxY": 311,
+      "drift": 1,
+      "fx": {
+        "arc": {
+          "enabled": false,
+          "size": 0.65,
+          "count": 1,
+          "frames": 1,
+          "tint": false
+        },
+        "spark": {
+          "enabled": false,
+          "size": 1.1,
+          "count": 10,
+          "frames": 1,
+          "tint": false
+        },
+        "star": {
+          "enabled": false,
+          "size": 0.94,
+          "count": 3,
+          "frames": 1,
+          "tint": false
+        }
+      }
+    },
+    {
+      "name": "笑话之后",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "rotate": 0,
+      "flip": false,
+      "prop": true,
+      "front": true,
+      "fxX": 948,
+      "fxY": 854,
+      "drift": 1,
+      "fx": {
+        "arc": {
+          "enabled": false,
+          "size": 0.65,
+          "count": 1,
+          "frames": 1,
+          "tint": false
+        },
+        "spark": {
+          "enabled": false,
+          "size": 1.1,
+          "count": 10,
+          "frames": 1,
+          "tint": false
+        },
+        "star": {
+          "enabled": false,
+          "size": 0.83,
+          "count": 2,
+          "frames": 1,
+          "tint": false
+        }
+      }
+    }
+  ],
+  "assets": {}
+}

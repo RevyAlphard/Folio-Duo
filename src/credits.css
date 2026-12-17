@@ -1,0 +1,11 @@
+#duo-credits{padding:0;width:min(700px,93vw);max-height:84vh;overflow:auto;overscroll-behavior:contain;border:0;border-radius:14px;background:#fff;color:#1a2531;font:14px/1.7 "Segoe UI","Microsoft YaHei UI",sans-serif;cursor:auto;box-shadow:0 17px 80px #10182644}
+#duo-credits::backdrop{background:#1018247a;backdrop-filter:blur(3px)}
+#duo-credits form{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff;padding:16px 22px;margin:0;border-bottom:1px solid #dde1e5}
+#duo-credits h2{margin:0;font-size:18px;line-height:1.3}
+#duo-credits form button{font-family:inherit;font-size:13px;line-height:1.4;font-weight:600;color:white;background:#172331;border:0;border-radius:6px;padding:6px 14px;white-space:nowrap;cursor:pointer}
+#duo-credits section{display:block;padding:0 22px 22px;overflow-wrap:anywhere}
+#duo-credits h3{font-size:16px;margin:20px 0 7px}
+#duo-credits h4{font-size:14px;margin:15px 0 4px}
+#duo-credits p{color:#415066;font-size:14px;line-height:1.7;margin:6px 0 10px}
+#duo-credits a{color:#10569d;text-underline-offset:3px}
+#duo-credits .duo-scope{background:#fff0ed;color:#8b261a;margin-top:18px;padding:10px 14px;border-left:3px solid #d83726}

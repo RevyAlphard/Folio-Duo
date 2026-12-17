@@ -1,0 +1,16 @@
+{
+  "name": "folio-duo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Offline dual-scene wallpaper studio with editable typography and 30-second loops.",
+  "license": "SEE LICENSE IN NOTICE.md",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node tools/smoke.cjs",
+    "test:browser": "node tools/check.cjs && node tools/check-layout.cjs && node tools/check-text.cjs && node tools/check-brand.cjs",
+    "test:4k": "node tools/check-text.cjs --4k && node tools/check-brand.cjs --4k"
+  }
+}

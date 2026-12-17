@@ -1,0 +1,121 @@
+{
+  "format": "Folio-Duo/1",
+  "textLayout": 2,
+  "design": "b",
+  "layout": "r",
+  "layoutPrefs": {},
+  "name": "",
+  "width": 1920,
+  "fps": 60,
+  "colors": [
+    "#e9e4da",
+    "#161b24",
+    "#c72e2a",
+    "#67e6f4",
+    "#074556"
+  ],
+  "text": {
+    "title": "",
+    "surname": "",
+    "local": "",
+    "project": "",
+    "number": "",
+    "team": "",
+    "teamLine": "",
+    "role": "",
+    "quote": "",
+    "track": "",
+    "country": "",
+    "grandPrix": "",
+    "year": "",
+    "corporateName": ""
+  },
+  "cut": [
+    1.8,
+    1.8
+  ],
+  "wave": false,
+  "signal": true,
+  "motion": {
+    "camera": 1,
+    "surge": true,
+    "sweep": true,
+    "split": true,
+    "reverse": true
+  },
+  "scenes": [
+    {
+      "name": "",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "rotate": 0,
+      "flip": false,
+      "prop": true,
+      "front": true,
+      "fxX": 849,
+      "fxY": 370,
+      "drift": 1,
+      "fx": {
+        "arc": {
+          "enabled": true,
+          "size": 0.79,
+          "count": 1,
+          "frames": 1,
+          "tint": false
+        },
+        "spark": {
+          "enabled": true,
+          "size": 1.1,
+          "count": 10,
+          "frames": 1,
+          "tint": false
+        },
+        "star": {
+          "enabled": true,
+          "size": 0.94,
+          "count": 3,
+          "frames": 1,
+          "tint": false
+        }
+      }
+    },
+    {
+      "name": "",
+      "x": 0,
+      "y": 0,
+      "scale": 1,
+      "rotate": 0,
+      "flip": false,
+      "prop": true,
+      "front": true,
+      "fxX": 874,
+      "fxY": 277,
+      "drift": 1,
+      "fx": {
+        "arc": {
+          "enabled": true,
+          "size": 0.65,
+          "count": 1,
+          "frames": 1,
+          "tint": false
+        },
+        "spark": {
+          "enabled": true,
+          "size": 1.1,
+          "count": 10,
+          "frames": 1,
+          "tint": false
+        },
+        "star": {
+          "enabled": true,
+          "size": 0.83,
+          "count": 2,
+          "frames": 1,
+          "tint": false
+        }
+      }
+    }
+  ],
+  "assets": {}
+}

@@ -1,0 +1,51 @@
+{
+  "design": "r",
+  "width": 1920,
+  "fps": 60,
+  "text": {
+    "title": "RITSU",
+    "surname": "MINASE",
+    "local": "水瀬 律",
+    "team": "SHIRANAMI",
+    "teamLine": "GRAND PRIX",
+    "role": "SG–26",
+    "project": "APEX GHOST",
+    "number": "37",
+    "track": "SUZUKA",
+    "country": "JPN",
+    "grandPrix": "JAPANESE GRAND PRIX",
+    "year": "2026",
+    "quote": "Check. One."
+  },
+  "colors": [
+    "#e9e4da",
+    "#161b24",
+    "#c72e2a",
+    "#67e6f4",
+    "#074556"
+  ],
+  "cut": [
+    1.8,
+    1.8
+  ],
+  "wave": false,
+  "motion": {
+    "camera": 1,
+    "surge": true,
+    "sweep": true,
+    "split": true,
+    "reverse": true
+  },
+  "scenes": [
+    {
+      "name": "半拍之间",
+      "fxX": 849,
+      "fxY": 370
+    },
+    {
+      "name": "把这一圈留下",
+      "fxX": 874,
+      "fxY": 277
+    }
+  ]
+}
